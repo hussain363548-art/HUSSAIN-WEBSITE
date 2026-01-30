@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👟 ShoesMart - Best Shoes & Footwear Shop</title>
+    <link rel="stylesheet" href="shoes-style.css">
+</head>
+<body>
+    <!-- Login Page (Hidden by default) -->
+    <div class="login-overlay" id="loginPage">
+        <div class="login-container">
+            <div class="login-box">
+                <h1 class="login-title">Login</h1>
+                <p class="login-subtitle">Welcome Back!</p>
+                
+                <div class="login-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+
+                    <a href="#shoesSite" class="login-btn">Login</a>
+                </div>
+
+                <div class="divider">OR</div>
+
+                <div class="social-login">
+                    <a href="#shoesSite" class="social-btn google-btn">
+                        <span>🔵</span> Google
+                    </a>
+                    <a href="#shoesSite" class="social-btn facebook-btn">
+                        <span>📘</span> Facebook
+                    </a>
+                </div>
+
+                <div class="signup-link">
+                    Don't have an account? <a href="#signupPage" class="signup-toggle">Sign up here</a>
+                </div>
+            </div>
+
+            <div class="login-image">
+                <div class="image-content">
+                    <h2>Welcome</h2>
+                    <p>Access your account and explore amazing features</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Page (Hidden by default) -->
+    <div class="login-overlay" id="signupPage">
+        <div class="login-container">
+            <div class="login-box">
+                <h1 class="login-title">Sign Up</h1>
+                <p class="login-subtitle">Create a new account</p>
+                
+                <div class="login-form">
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" name="password" placeholder="Create a password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirm" placeholder="Confirm your password" required>
+                    </div>
+
+                    <a href="#shoesSite" class="login-btn">Sign Up</a>
+                </div>
+
+                <div class="divider">OR</div>
+
+                <div class="social-login">
+                    <a href="#shoesSite" class="social-btn google-btn">
+                        <span>🔵</span> Sign up with Google
+                    </a>
+                    <a href="#shoesSite" class="social-btn facebook-btn">
+                        <span>📘</span> Sign up with Facebook
+                    </a>
+                </div>
+
+                <div class="signup-link">
+                    Already have an account? <a href="#loginPage" class="signup-toggle">Login here</a>
+                </div>
+            </div>
+
+            <div class="login-image">
+                <div class="image-content">
+                    <h2>Join Us</h2>
+                    <p>Create an account and start shopping today</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Shoes Website (Shown by default) -->
+    <div id="shoesSite">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">👟 EMPIRE FOOTWEAR</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#mens" class="nav-link">Men's</a></li>
+                <li><a href="#womens" class="nav-link">Women's</a></li>
+                <li><a href="#kids" class="nav-link">BOTH</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="navbar-buttons">
+                <a href="shirts.html" class="shirts-btn">👕 SHIRTS</a>
+                <div class="cart-icon">🛒 Cart (0)</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Banner -->
+    <header class="header" id="home">
+        <div class="header-content">
+            <h1>Welcome to EMPIRE FOOTWEAR</h1>
+            <h2>Huge Discount! 50% OFF on All Shoes</h2>
+            <button class="cta-button">Shop Now</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Men's Shoes Section -->
+        <section class="product-section" id="mens"></section>
+            <h2 class="section-title"> ＭＥＮ'Ｓ ＳＨＯＥＳ ＣＯＬＬＥＣＴＩＯＮ</h2>
+            <div class="price-header">
+                <del>$100</del>
+                <span class="sale-price">$50</span>
+            </div>
+            <div class="product-grid">
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRomDauAY6Sg5brCZM5L1FaQSxHtZgt4_f_uw&s" alt="Classic Black Sneaker">
+                    <p class="product-name">Classic Black Sneaker</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://static-01.daraz.pk/p/9a283ac05f0cf6875c0e278efb444e2f.jpg" alt="Sports Running Shoe">
+                    <p class="product-name">Sports Running Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://www.actionlifestyle.com/cdn/shop/files/MG_7309_77c94f82-b50f-48f3-9cd5-37fa62578098.jpg?v=1715678626&width=3024" alt="Casual Loafer">
+                    <p class="product-name">Casual Loafer</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://5.imimg.com/data5/ANDROID/Default/2022/2/MJ/AO/ZH/73718625/product-jpeg.jpg" alt="Premium Formal Shoe">
+                    <p class="product-name">Premium Formal Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNUhBiHsY6s8V_vIqvJVdUf_lkNSH0J_AG9A&s" alt="Basketball Shoe">
+                    <p class="product-name">Basketball Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$50</div>
+                    <img src="https://rukminim2.flixcart.com/image/300/300/xif0q/shoe/u/l/l/7-n-st-820-black-7-41-ranway-black-original-imahe6hnkrzjbdgy.jpeg" alt="Casual Trainer">
+                    <p class="product-name">Casual Trainer</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Women's Shoes Section -->
+        <section class="product-section" id="womens">
+            <h2 class="section-title"> ＷＯＭＥＮ'Ｓ ＳＨＯＥＳ ＣＯＬＬＥＣＴＩＯＮ</h2>
+            <div class="price-header">
+                <del>$150</del>
+                <span class="sale-price">$75</span>
+            </div>
+            <div class="product-grid">
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://shopecs.com/cdn/shop/files/DSC_2716_aadacdaa-8a61-48ab-80b1-fdcb55b9894e.jpg?v=1767692777&width=533" alt="Women's Heels">
+                    <p class="product-name">Women's Heels</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://www.shoeaffair.com.pk/cdn/shop/files/DSC_4688_750e771e-aad7-43e6-9749-ff393b3a3993.jpg?v=1758173483&width=600" alt="Women's Elegant Shoe">
+                    <p class="product-name">Women's Elegant Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://beechtree.pk/cdn/shop/articles/FW0.jpg?v=1724935722&width=1100" alt="Fashion Sandal">
+                    <p class="product-name">Fashion Sandal</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://admin.mochishoes.com/product/31-799/660/31-799LA24.jpg" alt="Casual Women's Shoe">
+                    <p class="product-name">Casual Women's Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/365430631/LB/YJ/FA/6215968/casual-women-shoes.jpg" alt="Women's Trainer">
+                    <p class="product-name">Women's Trainer</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$75</div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF4jCA4TL6kfhlrOu57_6A8FPUjwKH4tcynQ&s" alt="Sports Shoe">
+                    <p class="product-name">Women's Sports Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kids Shoes Section -->
+        <section class="product-section" id="kids">
+            <h2 class="section-title"> ＭＥＮ'Ｓ ＡＮＤ ＷＯＭＥＮ'Ｓ ＳＨＯＥＳ ＣＯＬＬＥＣＴＩＯＮ</h2>
+            <div class="price-header">
+                <del>$80</del>
+                <span class="sale-price">$40</span>
+            </div>
+            <div class="product-grid">
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                    <img src="https://m.media-amazon.com/images/I/71qogHkxuaL._AC_UF1000,1000_QL80_.jpg" alt="Kids' Sneaker">
+                    <p class="product-name">Kids' Sneaker</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                    <img src="https://images.meesho.com/images/products/359485530/7nieh_512.webp?width=512" alt="Kids' Sports Shoe">
+                    <p class="product-name">Kids' Sports Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                    <img src="https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/57/6525191/1.jpg?7680" alt="Kids' Casual Shoe">
+                    <p class="product-name">Kids' Casual Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                    <img src="https://ae01.alicdn.com/kf/Sb794aefc3217454b9bfafcaa0a1d8b0cR.jpg_640x640q90.jpg" alt="Kids' Running Shoe">
+                    <p class="product-name">Kids' Running Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                    <img src="https://servis.pk/cdn/shop/files/M-CH-0500002GREY.jpg?v=1756668180&width=533" alt="Kids' School Shoe">
+                    <p class="product-name">Kids' School Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <div class="price-badge">$40</div>
+                <img src="https://chasevalue.pk/cdn/shop/files/IMG_8048_940x.jpg?v=1760428601" alt="Kids' School Shoe">
+                    <p class="product-name">Kids' School Shoe</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers Section -->
+        <section class="product-section offers-section">
+            <h2 class="section-title">⭐ Why SHOES EMPIRE FOOTWEAR?</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>📦 Free Shipping</h3>
+                    <p>On orders above $50</p>
+                </div>
+                <div class="offer-card">
+                    <h3>↩️ Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="offer-card">
+                    <h3>🔒 Secure Payment</h3>
+                    <p>100% safe & secure</p>
+                </div>
+                <div class="offer-card">
+                    <h3>🤝 24/7 Support</h3>
+                    <p>Customer service available</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About EMPIRE FOOTWEAR</h3>
+                <p>Your one-stop destination for quality footwear at unbeatable prices. We offer the latest shoe styles for men, women, and kids.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#mens">Men's Shoes</a></li>
+                    <li><a href="#womens">Women's Shoes</a></li>
+                    <li><a href="#kids">Kids' Shoes</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📧 Email: support@empirefootwear.com</p>
+                <p>📞 Phone: 92-3458117521</p>
+                <p>🏪 Store Hours: Mon-Fri 9AM-6PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EMPIRE FOOTWEAR. All Rights Reserved. 👟</p>
+        </div>
+    </footer>
+    </div>
+</body>
+</html>

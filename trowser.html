@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ShirtsMart - Best Shirts & Apparel Shop</title>
+    <link rel="stylesheet" href="shirts-style.css">
+</head>
+
+<body>
+    <!-- Login Page (Hidden by default) -->
+    <div class="login-overlay" id="loginPage">
+        <div class="login-container">
+            <div class="login-box">
+                <h1 class="login-title">Login</h1>
+                <p class="login-subtitle">Welcome Back!</p>
+
+                <div class="login-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+
+                    <a href="#shirtsSite" class="login-btn">Login</a>
+                </div>
+
+                <div class="divider">OR</div>
+
+                <div class="social-login">
+                    <a href="#trowserSite" class="social-btn google-btn">
+                        <span>🔵</span> Google
+                    </a>
+                    <a href="#trowserSite" class="social-btn facebook-btn">
+                        <span>📘</span> Facebook
+                    </a>
+                </div>
+
+                <div class="signup-link">
+                    Don't have an account? <a href="#signupPage" class="signup-toggle">Sign up here</a>
+                </div>
+            </div>
+
+            <div class="login-image">
+                <div class="image-content">
+                    <h2>Welcome</h2>
+                    <p>Access your account and explore amazing features</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Page (Hidden by default) -->
+    <div class="login-overlay" id="signupPage">
+        <div class="login-container">
+            <div class="login-box">
+                <h1 class="login-title">Sign Up</h1>
+                <p class="login-subtitle">Create a new account</p>
+
+                <div class="login-form">
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" name="password" placeholder="Create a password"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirm" placeholder="Confirm your password"
+                            required>
+                    </div>
+
+                    <a href="#shirtsSite" class="login-btn">Sign Up</a>
+                </div>
+
+                <div class="divider">OR</div>
+
+                <div class="social-login">
+                    <a href="#shirtsSite" class="social-btn google-btn">
+                        <span>🔵</span> Sign up with Google
+                    </a>
+                    <a href="#shirtsSite" class="social-btn facebook-btn">
+                        <span>📘</span> Sign up with Facebook
+                    </a>
+                </div>
+
+                <div class="signup-link">
+                    Already have an account? <a href="#loginPage" class="signup-toggle">Login here</a>
+                </div>
+            </div>
+
+            <div class="login-image">
+                <div class="image-content">
+                    <h2>Join Us</h2>
+                    <p>Create an account and start shopping today</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Shirts Website (Shown by default) -->
+    <div id="shirtsSite">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">👕 PREMIUM SHIRTS COLLECTION</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#mens" class="nav-link">Men's</a></li>
+                    <li><a href="#womens" class="nav-link">Women's</a></li>
+                    <li><a href="#casual" class="nav-link">Casual</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="cart-icon">🛒 Cart (0)</div>
+            </div>
+        </nav>
+
+        <!-- Header Banner -->
+        <header class="header" id="home">
+            <div class="header-content">
+                <h1>WELCOME TO PREMIUM TROUSERS COLLECTION</h1>
+                <h2>Huge Discount! 40% OFF on All Trousers</h2>
+                <button class="cta-button">Shop Now</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- Men's Shirts Section -->
+            <section class="product-section" id="mens">
+                <h2 class="section-title"> ＭＥＮ'Ｓ TROUSER ＣＯＬＬＥＣＴＩＯＮ</h2>
+                <div class="price-header">
+                    <del>$60</del>
+                    <span class="sale-price">$36</span>
+                </div>
+
+                <div class="product-grid">
+
+
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                    <img src="https://indusrobe.com/cdn/shop/files/grey-trouser-for-boys-fleece-indusrobe-1.jpg?v=1714115005&width=600" alt="Black Casual Shirt">
+
+                        <p class="product-name">BLACK CASUAL CLASSIC SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://i.ebayimg.com/images/g/iBgAAeSwCfNo9YUH/s-l225.jpg"
+                            alt="Blue Casual Shirt">
+                        <p class="product-name">BLUE CASUAL CLASSIC SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxlPVdyVquR0XsH260SegYaZZot2sDz9txVw&s"
+                            alt="Striped Formal Shirt">
+                        <p class="product-name">SIMPLE CLASSIC WHITE SHIRT</p>
+                        <button class="add-btn">Add to card</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://img01.ztat.net/article/spp-media-p1/1c62eacb6578432c8ff548419bdf8b79/48b4c5932adc42d597da716246c669d3.jpg?imwidth=300&filter=packshot"
+                            alt="Black Polo Shirt">
+                        <p class="product-name">COTTON CLASSIC WHITE SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://i.ebayimg.com/images/g/O68AAOSwDvpmb0oQ/s-l1200.jpg" alt="Grey Cotton Shirt">
+                        <p class="product-name">Grey ANIME STYLE SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://belier.com/cdn/shop/files/4_e2c40663-3596-4909-a39b-2850c22ad2b5.jpg?v=1746035582"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">BLACK ANIME SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://i5.walmartimages.com/asr/2de9cd6d-1dee-48c6-b3af-b78800e5c281.68c9fc15aa4dd19795ce105b8ef27ae6.jpeg?odnHeight=328&odnWidth=328&odnBg=FFFFFF"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">Brown casual shirt</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVSW6jR3O8G7FELUuHjSv3MNhtaVvsr3aumw&s"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">Brown Casual Shirt</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://images-eu.ssl-images-amazon.com/images/I/81tXT6Mz3uL._AC_UL600_SR600,600_.jpg"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">BLACK ANIME EYE SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://cdn.media.amplience.net/i/frasersdev/48306903_o?fmt=auto&upscale=false&w=345&h=345&sm=c&$h-ttl$"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">BLACK ANIME SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYoLzWhdaovK2QEoF0JSxL_-oruUNbRgpPDA&s"
+                            alt="Red Casual Shirt">
+                        <p class="product-name"> MONEY HEIST SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://i5.walmartimages.com/asr/9bc6eaa1-36cc-44e8-9e84-78fdde3ec0cc.4bf3381b4bd52539327553ec5e182593.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                            alt="Red Casual Shirt">
+                        <p class="product-name"> MONEY HEIST SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://m.media-amazon.com/images/I/716BOyqE2YL.jpg"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">WHITE TOM SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://i5.walmartimages.com/asr/ca8f43f7-739c-4835-aacd-d77d014d1c5c.8062b6e61f4c5ca87a9c88cbbae36893.jpeg"
+                            alt="Red Casual Shirt">
+                        <p class="product-name"> SIMPLE WHITE SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+                    <div class="product">
+                        <div class="price-badge">$36</div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVSds9R0Mi-ztBJM0IAISqk2fAY0Rcq0B3-w&s"
+                            alt="Red Casual Shirt">
+                        <p class="product-name">PREMIUM BLACK SHIRT</p>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+
+
+
+
+
+
+                </div>
+            </section>
+
+            
